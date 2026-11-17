@@ -1,0 +1,15 @@
+packet_id,customer_id,received_date,branch
+PKT-001,CUS-001,2026-01-01,Mysuru - Devaraja Market
+PKT-002,CUS-002,2025-12-04,Mysuru - Devaraja Market
+PKT-003,CUS-003,2026-03-10,Mysuru - Devaraja Market
+PKT-004,CUS-004,2026-02-02,Mysuru - Devaraja Market
+PKT-005,CUS-005,2026-04-15,Mysuru - Devaraja Market
+PKT-006,CUS-009,2026-02-10,Mysuru - Devaraja Market
+PKT-007,CUS-009,2026-06-05,Mysuru - Devaraja Market
+PKT-008,CUS-010,2026-05-18,Mysuru - Devaraja Market
+PKT-009,CUS-006,2026-08-12,Mysuru - Devaraja Market
+PKT-010,CUS-007,2026-08-06,Mysuru - Devaraja Market
+PKT-011,CUS-008,2026-08-20,Mysuru - Devaraja Market
+PKT-012,CUS-007,2026-09-02,Mysuru - Devaraja Market
+PKT-013,CUS-010,2026-09-03,Mysuru - Devaraja Market
+PKT-014,CUS-006,2026-09-16,Mysuru - Devaraja Market

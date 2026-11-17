@@ -1,0 +1,2 @@
+loan_id,auction_date,reserve_price,sale_proceeds,auction_expenses,interest_recovered,charges_recovered,principal_recovered,surplus,deficit,status
+GL-0001,2026-09-02,1090893.26,1148768.89,11987.69,134840.70,0.00,1001940.00,0.50,0.00,SURPLUS_REFUND_DUE
